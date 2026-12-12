@@ -38,7 +38,7 @@ const LOJA = {
     ["Como vou acompanhar meu pedido?",
      "Após a confirmação do pagamento, você recebe no seu e-mail todas as informações do pedido."],
     ["Para onde vocês entregam?",
-     "Enviamos para todo o Brasil com frete grátis. O prazo varia de acordo com a sua região."],
+     "Enviamos para todo o Brasil com frete grátis. O prazo varia conforme sua região. Após a compra, você receberá um e-mail com os detalhes e informações sobre a entrega."],
     ["E se eu me arrepender?",
      "Você tem 7 dias após o recebimento para desistir da compra, conforme o Código de Defesa do Consumidor."]
   ]
@@ -58,11 +58,11 @@ const PRODUTOS = [
     destaque: true,
     nome: "Travesseiro Cervical Borboleta Memory Foam Alívio Dor Cervic",
     descricao: "Travesseiro cervical em formato borboleta, feito de espuma memory foam que se molda ao pescoço e à cabeça.",
-    precoOriginal: 67.73,
+    precoOriginal: 129.73,
     precoPromocional: 22.35,
     fotos: ["produtos/travesseiro-1.webp", "produtos/travesseiro-2.webp", "produtos/travesseiro-3.webp", "produtos/travesseiro-4.webp", "produtos/travesseiro-5.webp", "produtos/travesseiro-6.webp"],
     video: "",
-    pix: "00020101021226810014br.gov.bcb.pix2559qr.woovi.com/qr/v2/cob/aa3a7130-32b7-4967-a7f1-10662b478600520400005303986540522.355802BR5906Madbot6012PORTO ALEGRE62290525db223cd56d3b4a23b9142f7c96304D890"
+    pix: "00020126820014br.gov.bcb.pix01362d40d4cc-2700-485f-867a-165a5796744a0220Black Friday Ofertas520400005303986540522.355802BR5920ALAN JARDIM DE JESUZ6009Sao Paulo62240520daqr34823302870178926304C7AA"
   },
   {
     nome: "Ventilador Arno X-treme 9 Pás de Mesa Com Repelente 40cm Ve95",
@@ -71,7 +71,7 @@ const PRODUTOS = [
     precoPromocional: 92.45,
     fotos: ["produtos/ventilador-1.webp", "produtos/ventilador-2.webp", "produtos/ventilador-3.webp", "produtos/ventilador-4.webp", "produtos/ventilador-5.webp", "produtos/ventilador-6.webp", "produtos/ventilador-7.webp"],
     video: "",
-    pix: "00020101021226810014br.gov.bcb.pix2559qr.woovi.com/qr/v2/cob/dd3cc6ac-91b7-4361-bbbc-7f68ff4ad9cd520400005303986540592.455802BR5906Madbot6012PORTO ALEGRE62290525db6ac0a6e60f4865bdc17b1b56304F1E5"
+    pix: "00020126830014br.gov.bcb.pix01362d40d4cc-2700-485f-867a-165a5796744a0221Black Friday Ofertas 520400005303986540592.455802BR5920ALAN JARDIM DE JESUZ6009Sao Paulo62240520daqr34823302870150386304DBC9"
   },
   {
     nome: "Ventilador Arno X-treme 9 Pás de Coluna Com Repelente 40cm Ve95",
@@ -80,7 +80,7 @@ const PRODUTOS = [
     precoPromocional: 92.45,
     fotos: ["produtos/ventilador-coluna-1.webp", "produtos/ventilador-coluna-2.webp", "produtos/ventilador-coluna-3.webp", "produtos/ventilador-coluna-4.webp", "produtos/ventilador-coluna-5.webp", "produtos/ventilador-coluna-6.webp"],
     video: "",
-    pix: "00020101021226810014br.gov.bcb.pix2559qr.woovi.com/qr/v2/cob/dd3cc6ac-91b7-4361-bbbc-7f68ff4ad9cd520400005303986540592.455802BR5906Madbot6012PORTO ALEGRE62290525db6ac0a6e60f4865bdc17b1b56304F1E5"
+    pix: "00020126830014br.gov.bcb.pix01362d40d4cc-2700-485f-867a-165a5796744a0221Black Friday Ofertas 520400005303986540592.455802BR5920ALAN JARDIM DE JESUZ6009Sao Paulo62240520daqr34823302870150386304DBC9"
   },
   {
     nome: "Caixa Cooler MOR Térmica Preta 75 Litros",
@@ -89,7 +89,7 @@ const PRODUTOS = [
     precoPromocional: 49.90,
     fotos: ["produtos/cooler-2.webp", "produtos/cooler-3.webp", "produtos/cooler-4.webp", "produtos/cooler-1.webp"],
     video: "",
-    pix: "00020101021226810014br.gov.bcb.pix2559qr.woovi.com/qr/v2/cob/6089c53b-19aa-4f43-8636-9f96aafa8e29520400005303986540549.905802BR5906Madbot6012PORTO ALEGRE6229052544e237a70a664f97a7fa0b56c63048251"
+    pix: "00020126580014br.gov.bcb.pix01362d40d4cc-2700-485f-867a-165a5796744a520400005303986540549.905802BR5920ALAN JARDIM DE JESUZ6009Sao Paulo62240520daqr348233028708044463045663"
   },
   {
     nome: "Protetor Solar Facial NEUTROGENA SUN FRESH® Derm Care Oil Control Fluido Sem Cor FPS 80 40mL",
@@ -98,6 +98,6 @@ const PRODUTOS = [
     precoPromocional: 19.90,
     fotos: ["produtos/protetor-1.webp", "produtos/protetor-2.webp", "produtos/protetor-3.webp", "produtos/protetor-4.webp"],
     video: "",
-    pix: "00020101021226810014br.gov.bcb.pix2559qr.woovi.com/qr/v2/cob/fff23f72-ad97-4943-9cdf-f87488c0a835520400005303986540519.905802BR5906Madbot6012PORTO ALEGRE62290525cb47e5ff737b48699d3be2318630460B1"
+    pix: "00020126830014br.gov.bcb.pix01362d40d4cc-2700-485f-867a-165a5796744a0221Black Friday Ofertas 520400005303986540519.905802BR5920ALAN JARDIM DE JESUZ6009Sao Paulo62240520daqr34823302871209116304A60E"
   }
 ];
