@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ofertas especiais</title>
+  <meta name="description" content="Ofertas com desconto. Pagamento rápido via Pix.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar" id="topbar"></div>
+
+  <header class="header">
+    <div class="container header-in">
+      <span class="logo">Ofertas<b>.</b></span>
+      <span class="secure-tag"><svg viewBox="0 0 24 24"><path d="M6 10V7a6 6 0 0112 0v3M5 10h14v11H5z"/></svg>Compra segura</span>
+    </div>
+  </header>
+
+  <main id="view-loja" class="view">
+    <!-- produto em destaque -->
+    <section class="container feat" id="destaque"></section>
+
+    <!-- benefícios -->
+    <section class="container perks-bar">
+      <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 19a2 2 0 100-4 2 2 0 000 4zM17 19a2 2 0 100-4 2 2 0 000 4z"/></svg><b data-frete-label>Frete grátis</b><span>Para todo o Brasil</span></div>
+      <div><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><b>Pix</b><span>Aprovação imediata</span></div>
+      <div><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9M3 3v6h6"/></svg><b>7 dias</b><span>Para desistir da compra</span></div>
+      <div><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><b>Acompanhamento</b><span>Informações por e-mail</span></div>
+    </section>
+
+    <!-- outros produtos -->
+    <section class="container" id="produtos">
+      <h2 class="section-title">Aproveite também</h2>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Como comprar</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Escolha o produto</h3><p>Clique em comprar no produto que você quer.</p></div>
+        <div class="step"><b>2</b><h3>Informe a entrega</h3><p>Preencha seus dados e o endereço. O CEP completa o resto.</p></div>
+        <div class="step"><b>3</b><h3>Pague com Pix</h3><p>Escaneie o QR code ou copie o código no app do seu banco.</p></div>
+      </div>
+    </section>
+
+    <section class="container faq-wrap">
+      <h2 class="section-title">Dúvidas frequentes</h2>
+      <div class="faq" id="faq"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="pay-badges"><span>Pix</span><span>🔒 Site seguro</span><span>Frete grátis</span></div>
+        <p>Seus dados são usados apenas para processar e entregar o seu pedido.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ============ CHECKOUT ============ -->
+  <main id="view-checkout" class="view" hidden>
+    <div class="container narrow">
+      <button class="back" data-go="loja">← Voltar às ofertas</button>
+      <ol class="progress"><li class="done">Produto</li><li class="active">Dados</li><li>Pagamento</li></ol>
+
+      <div class="checkout">
+        <form id="form" novalidate>
+          <fieldset>
+            <legend>Dados pessoais</legend>
+            <label>Nome completo<input name="nome" autocomplete="name" required></label>
+            <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+            <div class="row">
+              <label>CPF<input name="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required></label>
+              <label>Celular / WhatsApp<input name="telefone" type="tel" inputmode="numeric" maxlength="15" placeholder="(00) 00000-0000" autocomplete="tel" required></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Endereço de entrega</legend>
+            <div class="row">
+              <label class="sm">CEP<input name="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code" required></label>
+              <span class="cep-status" id="cep-status"></span>
+            </div>
+            <label>Rua / Avenida<input name="rua" autocomplete="address-line1" required></label>
+            <div class="row">
+              <label class="sm">Número<input name="numero" required></label>
+              <label>Complemento<input name="complemento" placeholder="Opcional"></label>
+            </div>
+            <label>Bairro<input name="bairro" required></label>
+            <div class="row">
+              <label>Cidade<input name="cidade" autocomplete="address-level2" required></label>
+              <label class="sm">UF<input name="uf" maxlength="2" autocomplete="address-level1" required></label>
+            </div>
+          </fieldset>
+
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Ir para o pagamento</button>
+          <p class="secure">🔒 Pagamento seguro via Pix</p>
+        </form>
+
+        <aside class="summary" id="summary"></aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ PIX ============ -->
+  <main id="view-pix" class="view" hidden>
+    <div class="container narrow pad-top">
+      <ol class="progress"><li class="done">Produto</li><li class="done">Dados</li><li class="active">Pagamento</li></ol>
+
+      <div class="pix-card">
+        <div class="pix-head">
+          <div class="pix-logo"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <div>
+            <h2>Pedido <span id="pix-pedido"></span> gerado!</h2>
+            <p>Pague com Pix para concluir sua compra.</p>
+          </div>
+        </div>
+
+        <div class="pix-total">Total a pagar <strong id="pix-total"></strong></div>
+
+        <div id="pix-ok">
+          <div class="qr" id="qr"></div>
+          <ol class="pix-how">
+            <li>Abra o app do seu banco e escolha <b>Pix</b>.</li>
+            <li>Escaneie o QR code ou escolha <b>Pix Copia e Cola</b>.</li>
+            <li>Confira o valor e confirme o pagamento.</li>
+          </ol>
+          <label class="code-label">Código Pix copia e cola</label>
+          <div class="code-box">
+            <input id="pix-code" readonly>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" id="copy">Copiar código Pix</button>
+        </div>
+
+        <div id="pix-missing" class="alert" hidden>
+          O pagamento Pix ainda não foi configurado. Preencha a seção <b>pix</b> no arquivo <code>produtos.js</code>.
+        </div>
+
+        <div class="email-note">
+          <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+          <p>Após a confirmação do pagamento, você receberá todas as informações do seu pedido no e-mail <b id="pix-email"></b>.</p>
+        </div>
+
+        <a class="btn btn-whats btn-block" id="whats" target="_blank" rel="noopener" hidden>Enviar comprovante pelo WhatsApp</a>
+      </div>
+
+      <div class="summary small" id="pix-summary"></div>
+      <button class="back center" data-go="loja">Voltar à loja</button>
+    </div>
+  </main>
+
+  <!-- ============ MODAL DO PRODUTO ============ -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-bg" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="modal-x" data-close aria-label="Fechar">×</button>
+      <div class="modal-grid panel" id="modal-panel"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="produtos.js"></script>
+  <script src="assets/js/qrcode.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+COMO USAR O SEU SITE
+====================
+
+Tudo que você precisa editar fica no arquivo  produtos.js
+(abra com o Bloco de Notas, TextEdit ou VS Code).
+
+1) TROCAR OS PRODUTOS (até 10)
+   - Coloque as fotos e vídeos dentro da pasta  produtos/
+     (ex.: produtos/tenis1.jpg, produtos/tenis2.jpg, produtos/tenis.mp4)
+   - Em produtos.js, para cada produto preencha:
+       nome, descricao, precoOriginal,
+       fotos: ["produtos/tenis1.jpg", "produtos/tenis2.jpg"],
+       video: "produtos/tenis.mp4"   (ou link do YouTube, ou "" se não tiver)
+   - O preço com 70% OFF é calculado sozinho. Se quiser um valor
+     diferente, escreva em precoPromocional (ex.: 89.90). Use PONTO nos
+     centavos, não vírgula.
+   - Para adicionar um produto, copie um bloco { ... }, cole abaixo
+     e separe com vírgula. Para remover, apague o bloco inteiro.
+   - Dica: fotos quadradas (ex.: 1000x1000) e vídeos .mp4 com menos de 20 MB.
+
+2) CONFIGURAR O PIX
+   Jeito atual: cada produto tem o campo  pix  com o seu código
+   copia-e-cola (o valor do código deve ser igual ao preço do produto).
+   Com código fixo, cada pedido é de 1 unidade.
+   Produto em destaque no topo: coloque  destaque: true  em UM produto.
+
+   Outras opções:
+   Opção A (recomendada): preencha  chave, nomeRecebedor e cidade.
+     O site gera o QR code e o código copia-e-cola com o valor exato
+     de cada pedido.
+   Opção B: cole em  copiaECola  um código Pix gerado no app do banco.
+     Ele será o mesmo para todos os pedidos, então gere SEM valor fixo.
+   IMPORTANTE: depois de configurar, faça um pedido de teste e pague
+   R$ 0,01 (coloque um produto de teste) ou confira no app do banco se
+   o nome que aparece ao escanear é o seu.
+
+3) WHATSAPP (opcional, mas recomendado)
+   O site NÃO guarda nem envia os dados do cliente. Para você receber
+   o endereço de entrega, preencha  whatsapp  com seu número
+   (ex.: "5511999999999"). Na tela do Pix aparece um botão que abre o
+   WhatsApp com o pedido e o endereço já escritos.
+
+4) VER O SITE NO SEU COMPUTADOR
+   Dê dois cliques em index.html.
+
+5) PUBLICAR DE GRAÇA (escolha um)
+   Netlify (mais fácil):
+     - Entre em https://app.netlify.com/drop
+     - Arraste a PASTA do site para a página. Pronto, ele te dá um link.
+     - Para atualizar: crie uma conta grátis e arraste de novo no projeto.
+   Vercel:
+     - https://vercel.com  > Add New > Project > faça upload da pasta.
+   GitHub Pages:
+     - Crie um repositório público, envie todos os arquivos (Add file >
+       Upload files), depois Settings > Pages > Branch: main > Save.
+
+Observação: o preenchimento automático do endereço pelo CEP usa o
+serviço gratuito ViaCEP; se ele estiver fora do ar, o cliente digita.
